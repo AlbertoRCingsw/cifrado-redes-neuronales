@@ -1,0 +1,26 @@
+# Entorno virtual
+venv/
+.env/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+
+# Archivos de sistema
+.DS_Store
+
+# Archivos no relevantes o de prueba
+*.png
+*.keras
+*.h5
+*.txt
+
+# Excepción: La carpeta de resultados, que debe tener todo lo generado
+!resultados_finales/
+!resultados_finales/**/
+!resultados_finales/**/*.png
+!resultados_finales/**/*.txt
+
+# Jupyter
+jupyter/.ipynb_checkpoints/
